@@ -1,0 +1,67 @@
+name: Bug report
+description: Something in a Molecule product does not work as documented.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everything you write here is public. **Never post keys, tokens or private data.**
+        For anything private, email support@molecule.to. For a security vulnerability, use "Report a vulnerability" instead of this form.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Where did you hit the problem?
+      options:
+        - API
+        - Labs app
+        - Smart contracts
+        - AI tooling
+        - Documentation
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      options:
+        - Production
+        - Sandbox
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What you did, step by step. For an API call, include the request without its credentials.
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected
+      description: What you expected to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual
+      description: What happened instead. Include the error message if there was one.
+    validations:
+      required: true
+  - type: input
+    id: request-id
+    attributes:
+      label: Request ID
+      description: The `requestId` from the failing API response, if there is one.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Before you submit
+      options:
+        - label: I removed keys, tokens and private data from this report.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or share an idea
+    url: https://github.com/moleculeprotocol/community/discussions
+    about: Questions and ideas go to Discussions, where answers stay findable.
+  - name: Something private
+    url: mailto:support@molecule.to
+    about: Your account, keys or data. Email support@molecule.to and never post it here.
+  - name: Report a security vulnerability
+    url: https://github.com/moleculeprotocol/community/security/advisories/new
+    about: Report it privately, never in a public issue.
