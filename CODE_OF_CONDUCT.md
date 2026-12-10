@@ -23,4 +23,4 @@ Molecule staff never DM first. Anyone who messages you privately to offer suppor
 
 ## Moderation
 
-The Molecule team moderates this space. We may edit, hide, lock or remove posts that break these guidelines, and block accounts that keep breaking them. To report a post, use **Report content** on it or email [support@molecule.to](mailto:support@molecule.to).
+The Molecule team moderates this space. We may edit, hide, lock or remove posts that break these guidelines, and block accounts that keep breaking them. To report a post, email [support@molecule.to](mailto:support@molecule.to).
