@@ -19,7 +19,7 @@ This space is for people building on and using Molecule. These guidelines apply 
 
 ## Stay safe
 
-Molecule staff never DM first. Anyone who messages you privately to offer support is not us. For anything private, email [support@molecule.to](mailto:support@molecule.to).
+Molecule staff never DM first. Anyone who messages you privately to offer support is not us. Never share keys or tokens with anyone, Molecule staff included. For anything private, email [support@molecule.to](mailto:support@molecule.to).
 
 ## Moderation
 

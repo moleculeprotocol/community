@@ -10,12 +10,13 @@ Molecule is the infrastructure for recording, tokenizing and funding scientific 
 |---|---|
 | Ask a question or share an idea | [Discussions](https://github.com/moleculeprotocol/community/discussions) |
 | Report a bug | [Open an issue](https://github.com/moleculeprotocol/community/issues/new/choose) |
-| Raise something private: your account, keys or data | [support@molecule.to](mailto:support@molecule.to) |
+| Get help with your account or data | [support@molecule.to](mailto:support@molecule.to) |
 | Report a security vulnerability | [Report a vulnerability](https://github.com/moleculeprotocol/community/security/advisories/new), never in public |
 
 ## Stay safe
 
 - **Never post keys, tokens or private data.** Everything here is public.
+- **Never share keys or tokens with anyone, Molecule staff included.**
 - **Molecule staff never DM first.** Anyone who messages you privately to offer support is not us.
 - **For anything private, email [support@molecule.to](mailto:support@molecule.to).**
 
